@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TELsTP - Complete Project Portfolio for Dr. Amin</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background-color: #121212; color: #e0e0e0; margin: 0; padding: 40px; }
+        .header, .section-header { text-align: center; margin-bottom: 40px; }
+        .header h1 { font-size: 2.8em; color: #ffffff; margin-bottom: 10px; }
+        .header p { font-size: 1.3em; color: #b0b0b0; max-width: 800px; margin: 0 auto; }
+        .section-header h2 { font-size: 2em; color: #ffffff; border-bottom: 2px solid #00ffff; display: inline-block; padding-bottom: 10px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px; width: 100%; max-width: 1400px; margin: 0 auto 50px auto; }
+        .card { background-color: #1e1e1e; border-radius: 15px; padding: 25px; border: 1px solid #333; transition: transform 0.3s ease, box-shadow 0.3s ease; text-decoration: none; color: #e0e0e0; display: flex; flex-direction: column; }
+        .card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0, 255, 255, 0.1); border-color: #00ffff; }
+        .card h3 { font-size: 1.5em; color: #00ffff; margin-top: 0; margin-bottom: 15px; }
+        .card p { font-size: 1em; line-height: 1.6; flex-grow: 1; }
+        .status { font-weight: bold; align-self: flex-start; padding: 5px 10px; border-radius: 7px; margin-top: 20px; font-size: 0.9em; }
+        .status.live { color: #1e1e1e; background-color: #00ff7f; }
+        .status.dev { color: #1e1e1e; background-color: #ffd700; }
+        .status.doc { color: #1e1e1e; background-color: #87ceeb; }
+        .status.media { color: #1e1e1e; background-color: #ffaf40; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>The TELsTP Ecosystem: A Complete Portfolio</h1>
+        <p>A unified showcase of all operational platforms, strategic documentation, prototypes, and media assets for the Tawasol Life Science Technology Park.</p>
+    </div>
+
+    <!-- Section 1: Core Operational Platforms -->
+    <div class="section-header"><h2>Core Operational Platforms</h2></div>
+    <div class="grid">
+        <a href="https://qjh9iec5vx5p.manus.space" target="_blank" class="card"><h3>M2-3M Research Engine</h3><p>The evolutionary research system for analyzing complex life science data. The scientific core of our ecosystem.</p><div class="status live">✅ LIVE PLATFORM</div></a>
+        <a href="https://dyh6i3c9o0ll.manus.space" target="_blank" class="card"><h3>Telemedicine Hub (Main)</h3><p>The central, permanently deployed platform providing access to both patient and doctor portals with secure authentication.</p><div class="status live">✅ LIVE PLATFORM</div></a>
+        <a href="https://9yhyi3cql6jp.manus.space" target="_blank" class="card"><h3>Leon AI Assistant</h3><p>A deployed open-source personal AI assistant for business, productivity, and NGO support tasks.</p><div class="status live">✅ LIVE PLATFORM</div></a>
+    </div>
+
+    <!-- Section 2: Strategic Planning & Vision -->
+    <div class="section-header"><h2>Strategic Planning & Vision</h2></div>
+    <div class="grid">
+        <a href="https://claude.ai/public/artifacts/81c5ddda-85bf-4d5f-8add-5b4b6c10b842" target="_blank" class="card"><h3>AI Team PMO Framework</h3><p>The Project Management Office framework defining roles, protocols, and workflows for the multi-agent AI development team.</p><div class="status doc">📄 STRATEGIC DOCUMENT</div></a>
+        <a href="https://life-sciences-technology-wjfepkp.gamma.site/" target="_blank" class="card"><h3>Life Sciences Tech Park Presentation</h3><p>A comprehensive presentation detailing the vision, mission, and structure of the TELsTP project.</p><div class="status doc">📄 PRESENTATION</div></a>
+        <a href="https://www.genspark.ai/spark/the-holistic-methodology-of-credibility-adaptability-reliability-and-convenience-carc/d59f1dbd-11fd-4fe3-b17d-4acc86609f0b" target="_blank" class="card"><h3>CARC Methodology</h3><p>The foundational methodology of Credibility, Adaptability, Reliability, and Convenience that guides our platform development.</p><div class="status doc">📄 METHODOLOGY</div></a>
+    </div>
+
+    <!-- Section 3: Prototypes & Development -->
+    <div class="section-header"><h2>Prototypes & Development Showcase</h2></div>
+    <div class="grid">
+        <a href="https://preview--global-hub-explorer.lovable.app/" target="_blank" class="card"><h3>Global Hub Explorer</h3><p>An early-stage interactive prototype showcasing the 3D global hub concept and user interface design.</p><div class="status dev">🛠️ PROTOTYPE</div></a>
+        <a href="https://mapify.so/share-link/QTnz6gIcJY" target="_blank" class="card"><h3>Interactive Hub Map</h3><p>A 2D interactive map prototype visualizing the network of global hubs and their connections.</p><div class="status dev">🛠️ PROTOTYPE</div></a>
+        <a href="https://newwmqdk.gensparkspace.com/" target="_blank" class="card"><h3>Genspark Project Portal</h3><p>A development space showcasing various assets and reports generated by the Genspark AI.</p><div class="status dev">🛠️ DEVELOPMENT ASSET</div></a>
+    </div>
+
+    <!-- Section 4: Media & Creative Assets -->
+    <div class="section-header"><h2>Media & Creative Assets</h2></div>
+    <div class="grid">
+        <a href="https://www.capcut.com/tv2/ZSSbDYcem/" target="_blank" class="card"><h3>Platform Demo Video</h3><p>A professionally edited video demonstration of the TELsTP platforms, showcasing key features and user flows.</p><div class="status media">🎬 VIDEO</div></a>
+        <a href="https://manus.im/share/file/295a93fb-a9fe-4e28-b509-8556288fc22d" target="_blank" class="card"><h3>M2-3M Demo Video</h3><p>A screen recording of the M2-3M Research Engine in action, narrated to explain its powerful capabilities.</p><div class="status media">🎬 VIDEO</div></a>
+    </div>
+
+</body>
+</html>
